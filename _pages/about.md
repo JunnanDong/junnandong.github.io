@@ -81,6 +81,9 @@ redirect_from:
 <span style="font-family: Trebuchet MS; font-size: 15px; color: #8B008B; font: bold">arXiv</span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px; font:bold">2. [Diffusion LLMs] <b> [LADDER: Graph-Guided Diffusion Language Models for Efficient Multi-Hop Reasoning](https://arxiv.org/pdf/2609.24346).</b></span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px">Senlei Zhang, Linhao Luo, Qian-Wen Zhang, Siyu An, <b><span style="color: #CD5C5C">Junnan Dong†</span></b>, Shuhao Zhang, Xing Sun</span><br>
+<span style="font-family: Trebuchet MS; font-size: 15px; color: #8B008B; font: bold">arXiv</span><br>
+<span style="font-family: Trebuchet MS; font-size: 15px; font:bold">2. [Speculative Decoding] <b> [To be released]().</b></span><br>
+<span style="font-family: Trebuchet MS; font-size: 15px">To be released</span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px; color: #8B008B; font: bold">arXiv</span><br><br>
 <span style="font-size: 17px; font-family: Trebuchet MS; font: bold"><b>🤖 Agents 🤖</b></span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px; font:bold">3. [Agentic RAG / GraphRAG] <b> [🌟Youtu-GraphRAG: Vertically Unified Agents for Graph Retrieval-Augmented Complex Reasoning](https://github.com/TencentCloudADP/youtu-graphrag).</b></span><br>
