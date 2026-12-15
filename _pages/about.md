@@ -33,13 +33,14 @@ redirect_from:
 <span style="font-family: Trebuchet MS; font-size: 16px; font: bold">\[2025.02\] I am nominated by both the Department of Computing and the Faculty of Computer and Mathematical Science as the <b>Best Research Postgraduate Student</b> of 2024.</span><br>
 <span style="font-family: Trebuchet MS; font-size: 16px; font: bold">\[2023.04\] I passed the confirmation as a Ph.D. Candidate. Thanks to the distinguished panel members: [Prof. Song Guo (HKUST)](https://cse.hkust.edu.hk/admin/people/faculty/profile/songguo) and [Prof. Bo Li (PolyU)](https://www4.comp.polyu.edu.hk/~bo2li/). </span>
 
-<!-- <h1><span style="font-size: 20px; font-family: Trebuchet MS; font: bold"> 🕹 From Research to Production</span></h1>
+<h1><span style="font-size: 20px; font-family: Trebuchet MS; font-weight: bold;">🕹 Work Experience</span></h1>
 ---
-<span style="font-family: Trebuchet MS; font-size: 16px">[ 🚩[ICLR' 26]Youtu-GraphRAG](https://github.com/TencentCloudADP/youtu-graphrag)</span><br>
-<!-- <img src="/images/workbuddy.png" alt="workbuddy" width="100"/><br> --> 
-<!-- <img src="/images/cloudadp.png" alt="ADP" width="110"/><br>
-<br><span style="font-family: Trebuchet MS; font-size: 16px">[ 🚩 Deep Tabular Research](https://github.com/TencentCloudADP/youtu-graphrag)</span><br>
-<img src="/images/cloudadp.png" alt="ADP" width="110"/><br> -->
+<div style="display: flex; align-items: center; gap: 16px; margin-top: 8px;">
+  <img src="/images/tencentyoutu.jpg" alt="youtu" width="100" style="flex-shrink: 0;"/>
+  <div style="font-family: Trebuchet MS; font-size: 16px;">
+    <strong>Senior Researcher</strong> (Qingyun Talent Program 青云计划), Tencent Youtu Lab, 2025.04 - now
+  </div>
+</div>
 
 <h1><span style="font-size: 20px; font-family: Trebuchet MS; font: bold">🎙 Talks</span></h1>
 ---
