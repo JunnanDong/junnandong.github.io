@@ -35,11 +35,9 @@ redirect_from:
 
 <h1><span style="font-size: 20px; font-family: Trebuchet MS; font-weight: bold;">🕹 Work Experience</span></h1>
 ---
-<div style="display: flex; align-items: center; gap: 16px; margin-top: 8px;">
-  <img src="/images/tencentyoutu.jpg" alt="youtu" width="100" style="flex-shrink: 0;"/>
-  <div style="font-family: Trebuchet MS; font-size: 16px;">
-    <strong>Senior Researcher</strong> (Qingyun Talent Program 青云计划), Tencent Youtu Lab, 2025.04 - now
-  </div>
+  <img src="/images/tencentyoutu.jpg" alt="youtu" width="200" style="flex-shrink: 0;"/><br>
+<strong>Senior Researcher</strong> (Qingyun Talent Program 青云计划), Tencent Youtu Lab, 2025.04 - now
+
 </div>
 
 <h1><span style="font-size: 20px; font-family: Trebuchet MS; font: bold">🎙 Talks</span></h1>
