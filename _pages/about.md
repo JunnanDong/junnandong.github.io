@@ -88,7 +88,7 @@ redirect_from:
 <span style="font-family: Trebuchet MS; font-size: 15px; color: #8B008B; font: bold">ICLR 2026 [![GitHub stars](https://img.shields.io/github/stars/TencentCloudADP/youtu-graphrag?style=social)](https://github.com/TencentCloudADP/youtu-graphrag) &nbsp;(✨<span style="color: #CD5C5C">admitted by the DeepSeek Official Awesome Integrations</span> [Link](https://github.com/deepseek-ai/awesome-deepseek-integration))</span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px; font:bold">5. [Agent Memory] <b> [Latent Multimodal Memory Reasoning](https://junnandong.github.io/).</b></span><br>
 <span style="font-family: Trebuchet MS; font-size: 14px">Cai Ke, Xinghao Chen, Yuanchen Bei, Yuni Lai, Keyu Chen, Ruizhi Qiao, Siyu An, <b><span style="color: #CD5C5C">Junnan Dong†</span></b>, Ruifeng Xu, Xing Sun</span><br>
-<span style="font-family: Trebuchet MS; font-size: 15px; color: #8B008B; font: bold">ICLR 2027<</span><br>
+<span style="font-family: Trebuchet MS; font-size: 15px; color: #8B008B; font: bold">ICLR 2027</span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px; font:bold">6. [Agent Memory] <b> [Disentangling Long-Term Memory via Latent Neuro-Symbolic Reasoning](https://junnandong.github.io/).</b></span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px">Cai Ke, Xinghao Chen, Xiaoyu Shen, Keyu Chen, Siyu An, <b><span style="color: #CD5C5C">Junnan Dong†</span></b>, Ruifeng Xu, Ruizhi Qiao, Xing Sun</span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px; color: #8B008B; font: bold">arXiv</span><br>
