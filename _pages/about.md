@@ -75,10 +75,10 @@ redirect_from:
 <span style="font-size: 17px; font-family: Trebuchet MS; font: bold"><b>🕵 LLM Inference Optimization 🕵</b></span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px; font:bold">1. [KV Cache Reuse] <b> [🌟Attuner: Recomputation-Free KV Cache Reuse via Query-Side Adaptation](https://arxiv.org/abs/2609.36722).</b></span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px">Xinghao Chen*, <b>Junnan Dong*</b>, Cai Ke, Chak Tou Leong, Haocheng Sun, Keyu Chen, Siyu An, Ruizhi Qiao, Xing Sun, Wenjie Li, Xiaoyu Shen</span><br>
-<span style="font-family: Trebuchet MS; font-size: 15px; color: #8B008B; font: bold">arXiv</span><br>
+<span style="font-family: Trebuchet MS; font-size: 15px; color: #8B008B; font: bold">ICLR 2027</span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px; font:bold">2. [Diffusion LLMs] <b> [LADDER: Graph-Guided Diffusion Language Models for Efficient Multi-Hop Reasoning](https://arxiv.org/pdf/2609.24346).</b></span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px">Senlei Zhang, Linhao Luo, Qian-Wen Zhang, Siyu An, <b><span style="color: #CD5C5C">Junnan Dong†</span></b>, Shuhao Zhang, Xing Sun</span><br>
-<span style="font-family: Trebuchet MS; font-size: 15px; color: #8B008B; font: bold">arXiv</span><br>
+<span style="font-family: Trebuchet MS; font-size: 15px; color: #8B008B; font: bold">ICLR 2027<</span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px; font:bold">3. [Speculative Decoding] <b> [To be released]().</b></span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px">To be released</span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px; color: #8B008B; font: bold">arXiv</span><br><br>
@@ -86,11 +86,11 @@ redirect_from:
 <span style="font-family: Trebuchet MS; font-size: 15px; font:bold">4. [Agentic RAG / GraphRAG] <b> [🌟Youtu-GraphRAG: Vertically Unified Agents for Graph Retrieval-Augmented Complex Reasoning](https://github.com/TencentCloudADP/youtu-graphrag).</b></span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px"><b>Junnan Dong</b>, Siyu An, Yifei Yu, Qian-wen Zhang, Linhao Luo, Xiao Huang, Yunsheng Wu, Di Yin, Xing Sun</span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px; color: #8B008B; font: bold">ICLR 2026 [![GitHub stars](https://img.shields.io/github/stars/TencentCloudADP/youtu-graphrag?style=social)](https://github.com/TencentCloudADP/youtu-graphrag) &nbsp;(✨<span style="color: #CD5C5C">admitted by the DeepSeek Official Awesome Integrations</span> [Link](https://github.com/deepseek-ai/awesome-deepseek-integration))</span><br>
-<span style="font-family: Trebuchet MS; font-size: 15px; font:bold">5. [Agent Memory] <b> [Disentangling Long-Term Memory via Latent Neuro-Symbolic Reasoning](https://junnandong.github.io/).</b></span><br>
-<span style="font-family: Trebuchet MS; font-size: 15px">Cai Ke, Xinghao Chen, Xiaoyu Shen, Keyu Chen, Siyu An, <b><span style="color: #CD5C5C">Junnan Dong†</span></b>, Ruifeng Xu, Ruizhi Qiao, Xing Sun</span><br>
-<span style="font-family: Trebuchet MS; font-size: 15px; color: #8B008B; font: bold">arXiv</span><br>
-<span style="font-family: Trebuchet MS; font-size: 15px; font:bold">6. [Agent Memory] <b> [Latent Multimodal Memory Reasoning](https://junnandong.github.io/).</b></span><br>
+<span style="font-family: Trebuchet MS; font-size: 15px; font:bold">5. [Agent Memory] <b> [Latent Multimodal Memory Reasoning](https://junnandong.github.io/).</b></span><br>
 <span style="font-family: Trebuchet MS; font-size: 14px">Cai Ke, Xinghao Chen, Yuanchen Bei, Yuni Lai, Keyu Chen, Ruizhi Qiao, Siyu An, <b><span style="color: #CD5C5C">Junnan Dong†</span></b>, Ruifeng Xu, Xing Sun</span><br>
+<span style="font-family: Trebuchet MS; font-size: 15px; color: #8B008B; font: bold">ICLR 2027<</span><br>
+<span style="font-family: Trebuchet MS; font-size: 15px; font:bold">6. [Agent Memory] <b> [Disentangling Long-Term Memory via Latent Neuro-Symbolic Reasoning](https://junnandong.github.io/).</b></span><br>
+<span style="font-family: Trebuchet MS; font-size: 15px">Cai Ke, Xinghao Chen, Xiaoyu Shen, Keyu Chen, Siyu An, <b><span style="color: #CD5C5C">Junnan Dong†</span></b>, Ruifeng Xu, Ruizhi Qiao, Xing Sun</span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px; color: #8B008B; font: bold">arXiv</span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px; font:bold">7. [Agentic RAG] <b> [Deep Tabular Research via Continual Experience-Driven Execution](https://arxiv.org/abs/2603.09151).</b></span><br>
 <span style="font-family: Trebuchet MS; font-size: 15px"><b>Junnan Dong</b>, Chuang Zhou, Zheng Yuan, Yifei Yu, Siyu An, Di Yin, Xing Sun, Feiyue Huang</span><br>
